@@ -196,6 +196,7 @@ JARVIS or Ultron?**, arXiv 2025 [[paper]](https://arxiv.org/abs/2505.10924)
 *   **GenoTEX: An LLM Agent Benchmark for Automated Gene Expression Data Analysis**, MLCB 2025 [[paper]](https://arxiv.org/abs/2406.15341)
 *   **MLGym-Bench: A New Framework and Benchmark for Advancing AI Research Agents**, arXiv 2025 [[paper]](https://arxiv.org/abs/2502.14499)
 *   **PaperBench: Evaluating AI's Ability to Replicate AI Research**, arXiv 2025 [[paper]](https://arxiv.org/abs/2504.01848)
+*   **Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports**, arXiv 2025 [[paper]](https://arxiv.org/abs/2510.02190)
 *   **Time to REFLECT: Can We Trust LLM Judges for Evidence-based Research Agents?**, arXiv 2026 [[paper]](https://arxiv.org/abs/2605.19196)
 *   **SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents**, arXiv 2026 [[paper]](https://arxiv.org/abs/2610.21082)
 
